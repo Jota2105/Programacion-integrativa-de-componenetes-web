@@ -25,6 +25,7 @@ header, main, footer{
 
 header{
     border-bottom: 1px solid var(--borde);
+    font-size: larger;
 }
 
 h1{
@@ -54,6 +55,7 @@ section{
     border-radius:.75rem; 
 }
 .contacto{
+    
     list-style: none;
     padding: 0;
     display: flex;
@@ -63,13 +65,13 @@ section{
 
 .perfil{
     display: grid; 
-    grid-template-columns: 75px 1fr;
+    grid-template-columns: 110px 1fr;
     gap: .75rem;
     align-items: center;
 }
 .perfil img{
-    width: 95px;
-    height: 110px;
+    width: 120px;
+    height: 130px;
     object-fit: cover;
     border-radius: 50%;
     border: 1px solid var(--borde);
@@ -96,7 +98,7 @@ section{
     transition:transform .1s ease, border-color .1s ease;
 }
 
-.chip.activa{ border-color:var(--primario); 
+.hab.activa{ border-color:var(--primario); 
     transform:translateY(-2px); 
     box-shadow:0 0 0 3px rgba(79,70,229,.15) 
 }
