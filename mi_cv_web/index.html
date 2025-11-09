@@ -31,6 +31,7 @@
     <main id="contenido">
         <section id="perfil">
             <h2>Perfil</h2>
+            <button class="toggle" aria-controls="perfil-c" aria-expanded="true">Mostrar/ocultar</button>
             <div id="perfil-c"> 
                 <div class="perfil">
                     <img src="assets/foto_cv.jpg" alt="Juan Albarracin">
@@ -48,18 +49,20 @@
             </div>                
 
         </section>
-        <section>
+        <section id="formacion">
             <h2>Formación</h2>
-            <div>
+            <button class="toggle" aria-controls="formacion-c" aria-expanded="true">Mostrar/ocultar</button>
+            <div id="formacion-c">
                 <ul>
                     <li><strong>Ing. en Tecnologías de la información</strong> (cursando) - Universidad de las Fuerzas Armadas ESPE, 2021 - presente</li>
                     <li><strong>Bachillerato en Ciencias</strong> - Unidad Educativa Gran Colombia, 2015 - 2020</li>
                 </ul>
             </div>
         </section>
-        <section>
-      <h2>Experiencia / Proyectos</h2>      
-      <div>
+        <section id="proyectos">
+      <h2>Experiencia / Proyectos</h2>
+      <button class="toggle" aria-controls="proyectos-c" aria-expanded="true">Mostrar/ocultar</button>      
+      <div id="proyectos-c" class="grid">
         <article>
           <h3>Portafolio Web</h3>
           <p>Gestor de proyectos con componentes web</p>
@@ -90,15 +93,40 @@
         </article>
       </div>
     </section>
-    <section>
+    <section id="habilidades">
         <h2>Habilidades</h2>
-        <div>
+        <div class="habilidades-c" class="habilidades">
+          <div>
+            <h3>Técnicas</h3>
+            <ul class="habs">
+
+              <li class="hab">HTML, CSS</li>
+              <li class="hab">JavaScript</li>
+              <li class="hab">Python</li>
+              <li class="hab">PostgreSQL, Oracle</li>
+              <li class="hab">C, C++</li>
+              
+            </ul>
+          </div>
+
+          <div>
+            <h3>Habilidades blandas</h3>
+            <ul class="habs">
+
+              <li class="hab">Proactividad</li>
+              <li class="hab">Trabajo en equipo</li>
+              <li class="hab">Iniciativa</li>
+              <li class="hab">Organización</li>
+              
+            </ul>
+          </div>
 
         </div>
     </section>
 
     </main>
     <footer>
+      <small>©<span id="anio"> </span>Juan Diego Albarracin Hidalgo - CV</small>
         
     </footer>
 
