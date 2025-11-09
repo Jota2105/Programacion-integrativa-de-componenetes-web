@@ -1,0 +1,56 @@
+:root{
+    --primario: #4f46e5;
+    --texto:  #1f1937;  
+    --fondo:#ffffff;
+    --suave:#f3f4f6;
+    --borde:#e5e7eb;
+}
+
+
+body{
+    margin: 0;
+    font-family: sans-serif;
+    color: var(--texto);
+    background: var(--fondo);
+    line-height: 1.6;
+}
+
+header, main, footer{
+
+    width: min(900px, 90vw);
+    margin:auto;
+    padding: 1rem;
+
+}
+
+header{
+    border-bottom: 1px solid var(--borde);
+}
+
+h1{
+    margin: 25rem 0
+}
+
+.contacto{
+    list-style: none;
+    padding: 0;
+    display: flex;
+    gap: 75rem 1rem;
+    flex-wrap: wrap;
+}
+
+.perfil{
+    display: grid; 
+    grid-template-columns: 75px 1fr;
+    gap: .75rem;
+    align-items: center;
+}
+.perfil img{
+    width: 95px;
+    height: 110px;
+    object-fit: cover;
+    border-radius: 50%;
+    border: 1px solid var(--borde);
+    
+}
+
